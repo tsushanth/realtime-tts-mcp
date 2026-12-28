@@ -2,6 +2,12 @@
 
 An MCP server wrapping [ReadAloud](https://readaloudai.org)'s realtime streaming text-to-speech API as a `synthesize_speech` tool, plus the full lifecycle for streaming voice cloning (a newer, lower-latency cloning path, still being tuned). Returns playable WAV files.
 
+## Try it on Glama
+
+<a href="https://glama.ai/mcp/servers/tsushanth/realtime-tts-mcp"><img width="380" height="200" src="https://glama.ai/mcp/servers/tsushanth/realtime-tts-mcp/badge" alt="realtime-tts-mcp MCP server" /></a>
+
+The [Glama listing](https://glama.ai/mcp/servers/tsushanth/realtime-tts-mcp) lets you browse the server's tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+
 ## Tools
 
 - **`synthesize_speech(text, voice?, speed?)`** — converts text to spoken audio. `voice` is a voice id from the ReadAloud voice list and defaults to the standard English voice; `speed` defaults to `1.0`. Typical warm latency is well under a second.
